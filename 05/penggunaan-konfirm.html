@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Penggunaan dialog confirm</title>
+</head>
+<body>
+    <form id="myForm" onsubmit="return confirmSubmit()">
+        <label>Siapa Nama Lo :</label><br>
+        <br>
+        <input type="text" name="nama" required><br>
+        <br>
+        <input type="submit" value="Kirim">
+    </form>
+
+    <script>
+        function confirmSubmit() {
+            var yakin = confirm("Yakin mau liat Github Guee?Punya nyali Lo?");
+            
+            if (yakin) {
+                window.location = "https://github.com/Andraaaxyz";
+                return false;
+            } else {
+                document.write("yaudah lo disini aj");
+                return false; 
+            }
+        }
+    </script>
+</body>
+</html>

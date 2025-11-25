@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fungsi Output javascript</title>
+
+    <!-- menggunakan fungsi console.log -->
+    <script>
+        console.log("Hallo Dunia");
+    </script>    
+
+    <!-- menggunakan fungsi alert -->
+    <script>
+        alert("Hallo world!");
+
+        function sayHello() {
+            alert("Hallo");
+        }
+    </script>
+
+    <!-- menggunakan fungsi document.write -->
+    <script>
+        document.write("<h1>hallo dunia!!</h1>");
+        document.write("<p>Saya sedang belajar Javascript di <b>PetaniKode</b>!!!</p>")
+    </script>
+</head>
+<body>
+   <button onclick="sayHello()">Klikk gua</button>
+   
+   <!-- menggunakan innerHTML -->
+   <div id="hasil-"></div>
+   <script>
+    var hasil = document.getElementById("hasil-");
+    hasil.innerHTML = "<p>Aku suka JS ceunah</p>";
+   </script>
+</body>
+</html>

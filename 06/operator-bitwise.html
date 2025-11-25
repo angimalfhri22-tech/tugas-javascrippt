@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contoh operator bitwise</title>
+</head>
+<body>
+    
+    <script>
+        var x = 6;
+        var y = 3;
+
+        // operator and
+        var hasil = x & y;
+        document.write(`${x} & ${y} = ${hasil}<br/>`);
+
+        // operator or
+        var hasil = x | y;
+        document.write(`${x} | ${y} = ${hasil}<br/>`);
+
+        // operator xor
+        var hasil = x ^ y;
+        document.write(`${x} ^ ${y} = ${hasil}<br/>`);
+
+        // operator negasi
+        var hasil = ~x;
+        document.write(`~${x} = ${hasil}<br/>`);
+        
+        // operator right shift >>
+        var hasil = x >> y;
+        document.write(`${x} >> ${y} = ${hasil}<br/>`);
+
+        // operator left shift <<
+        var hasil = x << y;
+        document.write(`${x} << ${y} = ${hasil}<br/>`);
+
+        // operator right shift (unsigned) >>>
+        var hasil = x >>> y;
+        document.write(`${x} >>> ${y} = ${hasil}<br/>`);
+
+    </script>
+</body>
+</html>

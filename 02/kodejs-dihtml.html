@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Penulisan kode Javascript di HTML</title>
+    <script>
+        console.log("Hello JS dari Head"); //penulisan kode js di head
+    </script>
+</head>
+<body>
+    <script>
+        document.write("Javascript Edan");  //penulisan kode js di body
+    </script>
+
+    <!-- penulisan js eksternal -->
+    <script src="script.js"></script>
+
+    <!-- penulisan js pada atribut -->
+    <button onclick="alert('terimakasih udah klik!!')">P klik 100rb</button>
+
+    <textarea onkeyup="document.getElementById('counter').innerText = this.value.length" cols="30" rows="10"></textarea>
+    <p>Panjang: <span id="counter">0</span> karakter</p>
+
+    <!-- penulisan javascript pada URL -->
+    <a href="javascript:alert('hebatt kan  wllee?')">Klik dapat goceng</a>
+</body>
+</html>
